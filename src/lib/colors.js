@@ -40,6 +40,30 @@ const palettes = [
     ["E2E2DF", "D2D2CF", "E2CFC4", "F7D9C4", "FAEDCB", "C9E4DE", "C6DEF1", "DBCDF0", "F2C6DE", "F9C6C9"],
     ["DEC9E9", "DAC3E8", "D2B7E5", "C19EE0", "B185DB", "A06CD5", "9163CB", "815AC0", "7251B5", "6247AA"],
     ["E03615", "E24C16", "E46217", "E67818", "E88D18", "ECB81A", "EECE1B", "EFD91B", "F0DE1B", "F0E31B"],
+    // 潮生 · Tidal Glass
+    [
+        "051828", "0D3854", "116083", "118B9C", "34BEAF",
+        "8BE0C6", "E7F9DA", "FAE7A6", "E2B579", "957B60",
+        "425766", "193653", "0A203D", "10315C", "22508B",
+        "327CB2", "64ADD3", "ACE3E7", "ECFFF0", "97E5D0",
+        "48B8A6", "187E85", "105163", "0A3248", "061E30",
+    ],
+    // 朱砂 · Vermilion
+    [
+        "1B0E21", "501632", "942236", "CA3528", "F36232",
+        "FFAB58", "FFDF9E", "FFF2DA", "FFD8AE", "F78C5B",
+        "D44224", "99222A", "501329", "1D162A", "262946",
+        "445770", "829396", "CCC2A0", "F8D693", "FF9C47",
+        "DE452A", "A22030", "6B1634", "42122D", "261025",
+    ],
+    // 月鸢 · Moon Iris
+    [
+        "120E2C", "30225B", "5344A3", "7A74DE", "A4ACFF",
+        "CBE4FE", "F5FFFA", "FFD4DD", "E690BC", "B451A4",
+        "79379A", "402574", "1D194D", "102045", "1E3C65",
+        "306B91", "69B5CC", "B0EAF1", "E8E2FF", "C4A7FF",
+        "9467D9", "643B9E", "432565", "2A164B", "191037",
+    ],
 ].map(hex2rgb);
 
 const mapColors = (iterations, paletteIndex, coloringMethod) => {
